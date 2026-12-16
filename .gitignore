@@ -4,7 +4,8 @@
 /checkpoints/
 /results/
 /drive_package/
-/notebooks/
+/notebooks/*
+!/notebooks/podklady_prezentace.ipynb
 /submission*.csv
 /lynx_best.csv
 /turtle_best.csv
