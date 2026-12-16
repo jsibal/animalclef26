@@ -1,0 +1,43 @@
+# Private and generated project data
+/animal-clef-26-zcu-fav/
+/datasets/
+/checkpoints/
+/results/
+/drive_package/
+/notebooks/
+/submission*.csv
+/lynx_best.csv
+/turtle_best.csv
+
+# Model weights, feature caches, images and exports in any directory
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.npz
+*.npy
+*.bin
+*.ckpt
+*.h5
+*.parquet
+*.jsonl
+*.csv
+*.jpg
+*.jpeg
+*.png
+!/assets/pipeline.png
+*.pdf
+*.pptx
+*.docx
+
+# Local configuration and Python artifacts
+/.agents/
+/.aws/
+/.codex/
+/.serena/
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/

@@ -1,0 +1,12 @@
+numpy
+scipy
+scikit-learn
+opencv-python
+Pillow
+torch
+torchvision
+timm
+safetensors
+onnxruntime
+lightglue @ git+https://github.com/cvg/LightGlue.git
+sam3 @ git+https://github.com/facebookresearch/sam3.git@eef6839bcfc3458dd52ea80535dc6bd62aea86b1
